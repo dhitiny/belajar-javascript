@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>belajar javascript</title>
+</head>
+<body>
+    <h1>Belajar JavaScript</h1>
+    <!-- internal javascript -->
+     <!-- <script>
+
+        alert("selamat pagi!");
+     </script> -->
+
+<button id="klikSaya">Klik Saya</button>
+<p id="pesan"></p>
+<script>
+    const tombol = document.getElementById("klikSaya");
+    const pesan = document.getElementById("pesan"); 
+    tombol.addEventListener("click", function () {
+         pesan.textContent = "Tombol sudah diklik!";
+         tombol.style.backgroundColor = "blue";
+        });
+
+// cara lain
+tombol.onclick = function () {
+    pesan.textContent = "Tombol sudah diklik";
+}
+</script>
+     <!-- eksternal javascript -->
+
+    <script src="script.js">
+    </script>
+</body>
+</html>
